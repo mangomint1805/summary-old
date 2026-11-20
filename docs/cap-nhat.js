@@ -1,6 +1,13 @@
 /* Có gì mới trên web Tóm tắt kiến thức TOEIC Pre — mới nhất ở trên cùng. Thêm mục mới vào ĐẦU danh sách; id là ngày (YYYY-MM-DD), cùng ngày thì thêm hậu tố (2026-10-21b). link (tuỳ chọn): [đường dẫn, chữ trên nút]. */
 window.MT_UPDATES = [
   {
+    id: '2026-11-20', date: '20/11/2026',
+    title: 'Bảng đại từ dễ học hơn',
+    items: [
+      "Trên điện thoại, bảng đại từ không còn bị bẻ đôi chữ: kéo ngang để xem, cột \"Nghĩa\" đứng yên."
+    ]
+  },
+  {
     id: '2026-11-19', date: '19/11/2026',
     title: 'Dễ đọc, dễ bấm hơn trên điện thoại',
     items: [
