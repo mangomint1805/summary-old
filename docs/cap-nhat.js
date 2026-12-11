@@ -1,6 +1,13 @@
 /* Có gì mới trên web Tóm tắt kiến thức TOEIC Pre — mới nhất ở trên cùng. Thêm mục mới vào ĐẦU danh sách; id là ngày (YYYY-MM-DD), cùng ngày thì thêm hậu tố (2026-10-21b). link (tuỳ chọn): [đường dẫn, chữ trên nút]. */
 window.MT_UPDATES = [
   {
+    id: '2026-12-11', date: '11/12/2026',
+    title: 'Thêm Từ điển Minto',
+    items: [
+      "Thanh menu có thêm mục Từ điển: hơn 3.200 từ thông dụng có đủ nghĩa, ví dụ kèm dịch, cấu trúc đi kèm và phát âm Anh – Mỹ."
+    ]
+  },
+  {
     id: '2026-11-20', date: '20/11/2026',
     title: 'Bảng đại từ dễ học hơn',
     items: [
